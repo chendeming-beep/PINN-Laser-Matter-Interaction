@@ -1,0 +1,93 @@
+{
+  "model_file": "D:\\Files\\code\\PINN-Laser-Matter-Interaction\\COMSOL_Multiphysics_MCP\\comsol_models\\laser_lpbf_2d_standard_eta_kT\\laser_lpbf_2d_standard_eta_kT_v3_data_ready_optimized.mph",
+  "source_model_file": "D:\\Files\\code\\PINN-Laser-Matter-Interaction\\COMSOL_Multiphysics_MCP\\comsol_models\\laser_lpbf_2d_standard_eta_kT\\laser_lpbf_2d_standard_eta_kT_v2_data_ready.mph",
+  "model_version": "3_data_ready_optimized",
+  "purpose": "Module 1/2 COMSOL forward-data generator for eta and k(T) PINN inversion.",
+  "coordinate_mapping": {
+    "x": "COMSOL x",
+    "z": "COMSOL y exported as z_phys"
+  },
+  "sensor_layouts": {
+    "5": [
+      "0.80[mm]",
+      "1.10[mm]",
+      "1.40[mm]",
+      "1.70[mm]",
+      "2.00[mm]"
+    ],
+    "7": [
+      "0.80[mm]",
+      "1.00[mm]",
+      "1.20[mm]",
+      "1.40[mm]",
+      "1.60[mm]",
+      "1.80[mm]",
+      "2.00[mm]"
+    ],
+    "9": [
+      "0.80[mm]",
+      "0.95[mm]",
+      "1.10[mm]",
+      "1.25[mm]",
+      "1.40[mm]",
+      "1.55[mm]",
+      "1.70[mm]",
+      "1.85[mm]",
+      "2.00[mm]"
+    ],
+    "13": [
+      "0.70[mm]",
+      "0.825[mm]",
+      "0.95[mm]",
+      "1.075[mm]",
+      "1.20[mm]",
+      "1.325[mm]",
+      "1.45[mm]",
+      "1.575[mm]",
+      "1.70[mm]",
+      "1.825[mm]",
+      "1.95[mm]",
+      "2.075[mm]",
+      "2.20[mm]"
+    ]
+  },
+  "unseen_sensor_x": [
+    "0.90[mm]",
+    "1.10[mm]",
+    "1.30[mm]",
+    "1.50[mm]",
+    "1.70[mm]",
+    "1.90[mm]"
+  ],
+  "noise_levels_to_generate_downstream": {
+    "absolute_K": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "relative_percent": [
+      1.0,
+      3.0,
+      5.0
+    ]
+  },
+  "fixed_first_paper_parameters": [
+    "P_laser",
+    "r0",
+    "v_scan",
+    "rho",
+    "Cp0",
+    "h_top",
+    "h_side"
+  ],
+  "inversion_targets": [
+    "eta",
+    "k_model via k_a0/k_a1/k_a2"
+  ],
+  "notes": [
+    "Full-field export uses a structured 121 x 51 reference grid, not the sparse sensor dataset.",
+    "Power-check export uses one evaluation point carrying global integration expressions.",
+    "Sparse sensor exports are clean truth data; noisy T_obs files are generated downstream.",
+    "use_const_k=1 enables the constant-k baseline after a separate solve/export."
+  ]
+}

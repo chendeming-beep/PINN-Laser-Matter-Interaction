@@ -1,2 +1,10 @@
 __pycache__/
 *.py[cod]
+.venv/
+COMSOL_Multiphysics_MCP/.venv/
+*.log
+*.tmp
+*.bak
+*.mph.lock
+*.mph~
+*.autosave

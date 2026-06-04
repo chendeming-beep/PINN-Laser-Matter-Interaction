@@ -1,0 +1,9 @@
+[mcp_servers.comsol_multiphysics]
+command = "powershell.exe"
+args = [
+  "-NoProfile",
+  "-ExecutionPolicy",
+  "Bypass",
+  "-File",
+  "D:\\Files\\code\\PINN-Laser-Matter-Interaction\\scripts\\start_comsol_mcp.ps1"
+]
